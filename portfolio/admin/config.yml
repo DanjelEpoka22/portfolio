@@ -1,0 +1,180 @@
+# Decap CMS configuration — the portfolio dashboard (/admin)
+# Every save in the dashboard is a commit to the GitHub repository.
+# Only people with write access to the repository can log in.
+
+backend:
+  name: github
+  repo: DanjelEpoka22/portfolio
+  branch: main
+  commit_messages:
+    update: "Update {{collection}}: {{slug}}"
+
+# For testing on your own computer: run "npx decap-server" in the project folder
+# and open http://localhost:8080/admin/ (see README).
+local_backend: true
+
+site_url: https://danjelramku.netlify.app
+display_url: https://danjelramku.netlify.app
+logo_url: ../assets/favicon.svg
+
+media_folder: "assets/uploads"
+public_folder: "assets/uploads"
+
+collections:
+  # ---------------- Projects ----------------
+  - name: "projects"
+    label: "Projects"
+    icon: "code"
+    files:
+      - name: "projects"
+        label: "All projects"
+        file: "content/projects.json"
+        format: "json"
+        fields:
+          - label: "Projects"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.category}}"
+            add_to_top: true
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - label: "Slug (URL name)"
+                name: "slug"
+                widget: "string"
+                hint: "Lowercase words with dashes, e.g. hotel-management-system. Must be unique."
+                pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "Use lowercase letters, numbers and dashes only"]
+              - { label: "Category", name: "category", widget: "select", options: ["Back-end", "Security", "Web", "Other"], default: "Back-end" }
+              - { label: "Featured (shown first)", name: "featured", widget: "boolean", default: false }
+              - { label: "Year", name: "year", widget: "string", required: false }
+              - { label: "Context (company, course, freelance…)", name: "context", widget: "string", required: false }
+              - { label: "Short summary (card text, 1 sentence)", name: "summary", widget: "text" }
+              - label: "Overview"
+                name: "overview"
+                widget: "text"
+                required: false
+                hint: "Empty line = new paragraph. Lines starting with '- ' become a list. **bold**, `code` and [text](https://link) are supported."
+              - { label: "My role", name: "role", widget: "text", required: false }
+              - { label: "Key features", name: "highlights", widget: "list", field: { label: "Feature", name: "item", widget: "string" }, required: false }
+              - { label: "Tech stack", name: "tech", widget: "list", hint: "Comma-separated, e.g. C#, .NET, SQL Server", required: false }
+              - { label: "Cover image", name: "cover", widget: "image", required: false, choose_url: false }
+              - label: "Screenshots"
+                name: "gallery"
+                widget: "list"
+                required: false
+                summary: "{{fields.caption}}"
+                fields:
+                  - { label: "Image", name: "image", widget: "image", choose_url: false }
+                  - { label: "Caption", name: "caption", widget: "string", required: false }
+              - { label: "Source code URL (GitHub)", name: "code_url", widget: "string", required: false }
+              - { label: "Live demo URL", name: "demo_url", widget: "string", required: false }
+              - { label: "Code is private (company project)", name: "code_private", widget: "boolean", default: false }
+
+  # ---------------- Certifications ----------------
+  - name: "certifications"
+    label: "Certifications"
+    files:
+      - name: "certifications"
+        label: "All certifications"
+        file: "content/certifications.json"
+        format: "json"
+        fields:
+          - label: "Certifications"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.issuer}}"
+            add_to_top: true
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Issuer", name: "issuer", widget: "string" }
+              - { label: "Date (e.g. Mar 2027)", name: "date", widget: "string", required: false }
+              - { label: "Credential URL", name: "credential_url", widget: "string", required: false }
+              - { label: "Badge / logo", name: "image", widget: "image", required: false, choose_url: false }
+
+  # ---------------- Experience ----------------
+  - name: "experience"
+    label: "Experience"
+    files:
+      - name: "experience"
+        label: "Work experience"
+        file: "content/experience.json"
+        format: "json"
+        fields:
+          - label: "Positions"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.company}} — {{fields.role}}"
+            fields:
+              - { label: "Company", name: "company", widget: "string" }
+              - { label: "Role", name: "role", widget: "string" }
+              - { label: "Location", name: "location", widget: "string", required: false }
+              - { label: "Start (e.g. Nov 2024)", name: "start", widget: "string", required: false }
+              - { label: "End (e.g. Jan 2025 or Present)", name: "end", widget: "string", required: false }
+              - { label: "What I did", name: "points", widget: "list", field: { label: "Point", name: "item", widget: "string" } }
+              - { label: "Technologies", name: "tech", widget: "list", required: false }
+
+  # ---------------- Skills ----------------
+  - name: "skills"
+    label: "Skills"
+    files:
+      - name: "skills"
+        label: "Skill groups"
+        file: "content/skills.json"
+        format: "json"
+        fields:
+          - label: "Groups"
+            name: "groups"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Group name", name: "name", widget: "string" }
+              - { label: "Icon", name: "icon", widget: "select", options: ["server", "database", "shield", "layers", "tool", "code"], default: "code" }
+              - { label: "Skills", name: "items", widget: "list" }
+
+  # ---------------- Education ----------------
+  - name: "education"
+    label: "Education"
+    files:
+      - name: "education"
+        label: "Education"
+        file: "content/education.json"
+        format: "json"
+        fields:
+          - label: "Degrees"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.degree}}"
+            fields:
+              - { label: "School", name: "school", widget: "string" }
+              - { label: "Degree", name: "degree", widget: "string" }
+              - { label: "Start", name: "start", widget: "string" }
+              - { label: "End", name: "end", widget: "string" }
+              - { label: "Note", name: "note", widget: "string", required: false }
+
+  # ---------------- Profile ----------------
+  - name: "profile"
+    label: "Profile & CV"
+    files:
+      - name: "profile"
+        label: "Profile"
+        file: "content/profile.json"
+        format: "json"
+        fields:
+          - { label: "Name", name: "name", widget: "string" }
+          - { label: "Role", name: "role", widget: "string" }
+          - { label: "Focus line", name: "focus_line", widget: "string" }
+          - { label: "Tagline (hero)", name: "tagline", widget: "text" }
+          - { label: "About me", name: "summary", widget: "text", hint: "Empty line = new paragraph." }
+          - { label: "Location", name: "location", widget: "string" }
+          - { label: "E-mail", name: "email", widget: "string" }
+          - { label: "Phone", name: "phone", widget: "string", required: false }
+          - { label: "GitHub URL", name: "github", widget: "string", required: false }
+          - { label: "LinkedIn URL", name: "linkedin", widget: "string", required: false }
+          - { label: "CV (PDF)", name: "cv_file", widget: "file", required: false, choose_url: false }
+          - { label: "Show 'Open to new opportunities'", name: "open_to_work", widget: "boolean", default: true }
+          - label: "Terminal lines (hero)"
+            name: "terminal"
+            widget: "list"
+            summary: "$ {{fields.command}}"
+            fields:
+              - { label: "Command", name: "command", widget: "string" }
+              - { label: "Output", name: "output", widget: "string" }

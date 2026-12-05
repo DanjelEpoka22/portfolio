@@ -1,0 +1,6 @@
+{
+  "items": [
+    { "school": "Epoka University", "degree": "Master of Science in Computer Engineering", "start": "2025", "end": "Present", "note": "Coursework in network security, computer networks, operating systems and software engineering." },
+    { "school": "Epoka University", "degree": "Bachelor of Science in Computer Engineering", "start": "2022", "end": "2025", "note": "Excellence scholarship." }
+  ]
+}

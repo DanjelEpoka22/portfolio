@@ -1,0 +1,9 @@
+{
+  "groups": [
+    { "name": "Back-end", "icon": "server", "items": ["C#", ".NET", "ASP.NET MVC", "ASP.NET Core", "Entity Framework", "REST APIs", "WCF", "Swagger", "Java", "Python"] },
+    { "name": "Databases", "icon": "database", "items": ["SQL", "SQL Server", "PostgreSQL", "MySQL", "Database design"] },
+    { "name": "Security & Systems", "icon": "shield", "items": ["Secure coding", "Input validation", "SQL injection prevention", "Authentication", "Access control", "Computer networks", "Network security", "Linux"] },
+    { "name": "Platforms & Front-end", "icon": "layers", "items": ["Creatio (low-code)", "Business process automation", "JavaScript", "HTML", "CSS", "Bootstrap"] },
+    { "name": "Tools", "icon": "tool", "items": ["Git", "GitHub", "Visual Studio", "VS Code", "Bruno / Postman", "pgAdmin", "Cisco Packet Tracer"] }
+  ]
+}

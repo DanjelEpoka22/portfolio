@@ -1,0 +1,19 @@
+{
+  "name": "Danjel Ramku",
+  "role": "Back-End Developer",
+  "focus_line": "C# / .NET · REST APIs · Application Security",
+  "tagline": "I build reliable back-end systems with C# and .NET, and I care about keeping them secure.",
+  "summary": "Second-year Master's student in Computer Engineering at Epoka University, with professional software development experience at Deloitte and One Albania. I focus on back-end development with C#/.NET: web applications, REST APIs and server-side business logic on SQL databases.\n\nI enjoy turning business requirements into reliable solutions, from the data model to deployment, and debugging complex issues until they are solved. I have a strong interest in cybersecurity, with a solid foundation in computer networks, network security and Linux, and I always aim to write secure, well-tested code.",
+  "location": "Tirana, Albania",
+  "email": "danjel.ramku@gmail.com",
+  "phone": "+355 69 685 3727",
+  "github": "https://github.com/DanjelEpoka22",
+  "linkedin": "",
+  "cv_file": "",
+  "open_to_work": true,
+  "terminal": [
+    { "command": "whoami", "output": "Back-end developer · C# / .NET" },
+    { "command": "cat focus.txt", "output": "REST APIs · SQL · Secure coding · Linux" },
+    { "command": "./status --now", "output": "MSc Computer Engineering @ Epoka University" }
+  ]
+}

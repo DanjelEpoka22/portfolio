@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danjel Ramku — Back-End Developer</title>
+  <meta name="description" content="Danjel Ramku — Back-end developer (C# / .NET, REST APIs, SQL) with a strong interest in cybersecurity. Projects, experience and contact.">
+  <meta property="og:title" content="Danjel Ramku — Back-End Developer">
+  <meta property="og:description" content="C# / .NET · REST APIs · Application Security">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0A0F1C">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="#top">danjel<span>@</span>ramku<span>:~$</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications" data-section-link="certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="reveal">
+            <div class="status" id="status"><span class="dot"></span><span>Open to new opportunities</span></div>
+            <h1 id="hero-name">Danjel Ramku</h1>
+            <p class="role" id="hero-role"></p>
+            <p class="tagline" id="hero-tagline"></p>
+            <div class="hero-actions" id="hero-actions"></div>
+          </div>
+          <div class="terminal reveal" aria-label="Terminal summary">
+            <div class="terminal-bar"><i></i><i></i><i></i></div>
+            <div class="terminal-body" id="terminal"></div>
+          </div>
+        </div>
+        <div class="stats reveal" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">about</p>
+          <h2 class="section-title">About me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal" id="about-text"></div>
+          <div class="facts reveal" id="facts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">experience</p>
+          <h2 class="section-title">Professional experience</h2>
+        </div>
+        <div class="timeline" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">projects</p>
+          <h2 class="section-title">Selected projects</h2>
+          <p class="section-sub">Back-end systems, security-minded work and web applications. Open a project for the overview, my role, the tech stack and screenshots.</p>
+        </div>
+        <div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">skills</p>
+          <h2 class="section-title">Technical skills</h2>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Certifications (hidden when empty) -->
+    <section id="certifications" class="hidden">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">certifications</p>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+        <div class="cert-grid" id="cert-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">education</p>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="timeline" id="education-list"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <p class="eyebrow">contact</p>
+          <h2>Let’s work together</h2>
+          <p>I am open to back-end and security-focused roles. The fastest way to reach me is by e-mail.</p>
+          <div class="contact-actions" id="contact-actions"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span id="footer-name">© Danjel Ramku</span>
+      <span class="mono">Built with HTML, CSS & JavaScript · content managed with Decap CMS</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

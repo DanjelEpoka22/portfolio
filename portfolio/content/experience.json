@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "company": "Deloitte",
+      "role": "Creatio Developer Intern (BDS)",
+      "location": "Tirana, Albania",
+      "start": "Nov 2026",
+      "end": "Dec 2026",
+      "points": [
+        "Built a full Car Insurance application on the Creatio platform in the program \"Creatio Lab: From Zero to Junior Developer\".",
+        "Wrote server-side logic in C# / .NET: entity event listeners for validation and automatic calculations.",
+        "Built a custom REST web service with DTOs, authentication and input validation, tested with Bruno.",
+        "Automated business processes and integrated an external REST API; delivered from Dev to Test with clio."
+      ],
+      "tech": ["C#", ".NET", "Creatio", "JavaScript", "PostgreSQL", "REST"]
+    },
+    {
+      "company": "One Albania",
+      "role": "Junior Developer (Internship)",
+      "location": "Tirana, Albania",
+      "start": "Nov 2024",
+      "end": "Jan 2025",
+      "points": [
+        "Developed web applications with C#, ASP.NET MVC and Entity Framework.",
+        "Built back-end features and REST APIs on SQL Server.",
+        "Found and fixed bugs through testing and debugging; used Git/GitHub in a team.",
+        "Received a recommendation letter for performance and commitment."
+      ],
+      "tech": ["C#", "ASP.NET MVC", "Entity Framework", "SQL Server", "Git"]
+    },
+    {
+      "company": "Freelance",
+      "role": "Software / Web Developer",
+      "location": "Remote",
+      "start": "",
+      "end": "",
+      "points": [
+        "Built web applications and back-end features with SQL Server, MySQL and REST APIs.",
+        "Worked directly with clients: requirements, troubleshooting and documentation."
+      ],
+      "tech": ["C#", "SQL", "MySQL", "REST", "JavaScript"]
+    }
+  ]
+}
